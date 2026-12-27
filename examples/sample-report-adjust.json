@@ -1,0 +1,31 @@
+{
+  "capital_per_grid_usd": 175.0,
+  "components": {
+    "capital_and_sizing": 20,
+    "fees_and_edge": 14,
+    "range_and_spacing": 22,
+    "risk_controls": 13
+  },
+  "grid_spacing_pct": 0.3766,
+  "hard_blockers": [],
+  "mode": "spot",
+  "net_profit_per_grid_usd": 0.2741,
+  "net_spacing_pct": 0.1566,
+  "notes": [
+    "price is near a range edge \u2014 most grids sit on one side",
+    "grid spacing under 0.5% leaves little room after costs",
+    "grid uses a large share of the portfolio",
+    "round-trip costs take over 30% of each grid step",
+    "no stop below the range \u2014 decide now what a range break means",
+    "no review plan \u2014 grids need a scheduled range check",
+    "open-ended or very long duration without a hard review date"
+  ],
+  "pair": "BTC/USDT",
+  "portfolio_share_pct": 35.0,
+  "position_in_range_pct": 86.67,
+  "range_width_pct": 14.63,
+  "round_trip_cost_pct": 0.22,
+  "score": 69,
+  "verdict": "ADJUST FIRST",
+  "width_in_daily_moves": 4.88
+}

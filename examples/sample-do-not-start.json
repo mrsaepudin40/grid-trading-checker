@@ -1,0 +1,19 @@
+{
+  "capital_usd": 16000,
+  "current_price": 112000,
+  "duration_days": 0,
+  "fee_pct_per_trade": 0.3,
+  "grid_count": 100,
+  "has_review_plan": false,
+  "has_stop_loss": false,
+  "leverage": 10,
+  "lower_price": 98000,
+  "min_order_usd": 200,
+  "mode": "perp",
+  "pair": "BTC/USDT",
+  "portfolio_usd": 20000,
+  "spread_pct": 0.1,
+  "stop_loss_price": 0,
+  "upper_price": 110000,
+  "volatility_24h_pct": 3.0
+}

@@ -1,0 +1,19 @@
+{
+  "capital_usd": 2000,
+  "current_price": 100000,
+  "duration_days": 30,
+  "fee_pct_per_trade": 0.1,
+  "grid_count": 20,
+  "has_review_plan": true,
+  "has_stop_loss": true,
+  "leverage": 1,
+  "lower_price": 90000,
+  "min_order_usd": 10,
+  "mode": "spot",
+  "pair": "BTC/USDT",
+  "portfolio_usd": 20000,
+  "spread_pct": 0.02,
+  "stop_loss_price": 85000,
+  "upper_price": 110000,
+  "volatility_24h_pct": 3.0
+}

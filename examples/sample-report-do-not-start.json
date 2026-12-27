@@ -1,0 +1,35 @@
+{
+  "capital_per_grid_usd": 160.0,
+  "components": {
+    "capital_and_sizing": 2,
+    "fees_and_edge": 0,
+    "range_and_spacing": 10,
+    "risk_controls": 0
+  },
+  "grid_spacing_pct": 0.1167,
+  "hard_blockers": [
+    "current price is outside the grid range \u2014 the bot would sit idle or buy the top",
+    "fees + spread eat the whole grid spacing \u2014 every round trip loses money",
+    "grid capital is over 50% of the portfolio",
+    "leverage over 5x on a grid invites liquidation inside the range",
+    "leveraged perp grid without a stop loss",
+    "capital per grid is below the venue minimum order"
+  ],
+  "mode": "perp",
+  "net_profit_per_grid_usd": -0.9332,
+  "net_spacing_pct": -0.5833,
+  "notes": [
+    "grid spacing is tiny \u2014 consider fewer grids or a wider range",
+    "grid count outside the usual 5-60 band",
+    "no review plan \u2014 grids need a scheduled range check",
+    "open-ended or very long duration without a hard review date"
+  ],
+  "pair": "BTC/USDT",
+  "portfolio_share_pct": 80.0,
+  "position_in_range_pct": 116.67,
+  "range_width_pct": 11.54,
+  "round_trip_cost_pct": 0.7,
+  "score": 12,
+  "verdict": "DO NOT START",
+  "width_in_daily_moves": 3.85
+}

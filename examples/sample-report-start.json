@@ -1,0 +1,23 @@
+{
+  "capital_per_grid_usd": 100.0,
+  "components": {
+    "capital_and_sizing": 25,
+    "fees_and_edge": 20,
+    "range_and_spacing": 30,
+    "risk_controls": 25
+  },
+  "grid_spacing_pct": 1.0618,
+  "hard_blockers": [],
+  "mode": "spot",
+  "net_profit_per_grid_usd": 0.8418,
+  "net_spacing_pct": 0.8418,
+  "notes": [],
+  "pair": "BTC/USDT",
+  "portfolio_share_pct": 10.0,
+  "position_in_range_pct": 50.0,
+  "range_width_pct": 20.0,
+  "round_trip_cost_pct": 0.22,
+  "score": 100,
+  "verdict": "START",
+  "width_in_daily_moves": 6.67
+}
